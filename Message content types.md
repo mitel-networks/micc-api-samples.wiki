@@ -1,4 +1,6 @@
-# Message content types
+# Introduction
+
+This specification proposes new CloudLink chat functionality to support chat message custom content types. Message content types allow chat clients to display more than just plain text as inline chat messages, by including rich media types such as buttons, action cards, quick replies.
 
 ## General
 
